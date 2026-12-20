@@ -51,7 +51,7 @@
   <a><img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white"></a>
 </div>
 
-## ☁️ DevOps, Infrastructure & Cloud
+## ☁️ Cloud, DevOps, Infrastructure & Data
 <div>
   <a><img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"></a>
   <a><img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"></a>
